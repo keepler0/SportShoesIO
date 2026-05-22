@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="SportShoes.ConsoleUI/SportShoes.ConsoleUI.csproj" />
+  <Project Path="SportShoes.Data/SportShoes.Data.csproj" />
+  <Project Path="SportShoes.Entities/SportShoes.Entities.csproj" />
+  <Project Path="SportShoes.IoC/SportShoes.IoC.csproj" />
+  <Project Path="SportShoes.Services/SportShoes.Services.csproj" />
+</Solution>
